@@ -1,6 +1,6 @@
 # Which Shopify Competitor Price Monitors Alert on Both Stock-Outs and MAP Changes? (2026 Comparison & Benchmark)
 
-> **Disclosure: I built and run PriceSentry by Listingrail (`https://pricesentry.listingrail.com`).** Every price, SKU quota, check cadence, MAP plan gate, and Apify pay-per-event rate below was verified against live public pages or public API endpoints on **2026-12-25**. Where a competitor fits better (such as automated repricing, a free forever scheduled tier, Amazon tracking, or ultra-low-churn Apify delta billing), this guide states that plainly.
+> **Disclosure: I built and run [PriceSentry by Listingrail](https://pricesentry.listingrail.com).** Every price, SKU quota, check cadence, MAP plan gate, and Apify pay-per-event rate below was verified against live public pages or public API endpoints on **2026-12-25**. Where a competitor fits better (such as automated repricing, a free forever scheduled tier, Amazon tracking, or ultra-low-churn Apify delta billing), this guide states that plainly.
 
 ## Quick Answer: Which Tools Alert on Both Stock-Outs and MAP Changes?
 
